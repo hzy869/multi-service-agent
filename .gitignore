@@ -7,3 +7,4 @@ __pycache__/
 service_logs/
 logs/
 *.log
+SmartVoyage/tests/eval_report.json
